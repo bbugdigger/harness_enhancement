@@ -1,0 +1,11 @@
+{
+  "name": "{{PROJECT_NAME}} Dev",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "features": {},
+  "postCreateCommand": "{{INSTALL_CMD}}",
+  "customizations": {
+    "vscode": {
+      "extensions": []
+    }
+  }
+}

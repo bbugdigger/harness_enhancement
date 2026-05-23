@@ -1,0 +1,23 @@
+# Placeholder: harness-init detects your stack and fills real commands.
+# The agent should replace the steps below with project-specific commands.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install
+        run: {{INSTALL_CMD}}
+      - name: Lint
+        run: echo "Replace with your lint command"
+      - name: Type check
+        run: echo "Replace with your typecheck command"
+      - name: Test
+        run: {{VERIFY_CMD}}

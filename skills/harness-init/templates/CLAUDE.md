@@ -1,0 +1,1 @@
+See [AGENTS.md](./AGENTS.md) for the operating contract (startup, rules, definition of done, end-of-session).

@@ -1,0 +1,13 @@
+# {{PROJECT_NAME}} CI
+
+Runs lint, typecheck, and test on every push and PR.
+
+## Workflows
+
+| Workflow | Purpose |
+|----------|---------|
+| `ci.yml` | Lint, typecheck, test |
+| `commit-lint.yml` | Conventional commit enforcement |
+| `changelog-check.yml` | Changelog format validation (PRs only) |
+
+When adding new CI checks, update this file and the workflow.

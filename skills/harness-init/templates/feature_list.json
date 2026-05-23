@@ -1,0 +1,17 @@
+{
+  "wip_limit": 1,
+  "status_values": ["not_started", "in_progress", "blocked", "passing"],
+  "features": [
+    {
+      "id": "F001",
+      "priority": 1,
+      "area": "example",
+      "title": "Replace this with a real feature",
+      "user_visible_behavior": "Describe the behavior a user can observe when this passes.",
+      "status": "not_started",
+      "verification": "The exact command that proves this feature works.",
+      "evidence": "",
+      "notes": "passing requires recorded evidence and is effectively irreversible; at most one feature in_progress."
+    }
+  ]
+}
