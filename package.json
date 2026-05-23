@@ -1,0 +1,14 @@
+{
+  "name": "harness-setup",
+  "version": "0.1.0",
+  "description": "Cross-harness operational lifecycle suite — skills, prompts, and templates that make any repo reliable for AI coding agents across sessions.",
+  "license": "MIT",
+  "keywords": ["pi-package", "agent-skills", "harness-engineering"],
+  "pi": {
+    "skills": ["./skills"],
+    "prompts": ["./prompts"]
+  },
+  "scripts": {
+    "validate": "node scripts/validate-frontmatter.mjs"
+  }
+}
